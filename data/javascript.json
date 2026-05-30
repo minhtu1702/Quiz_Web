@@ -1,0 +1,15 @@
+{
+  "id":"javascript","title":"JavaScript Test","time":10,
+  "questions":[
+    {"question":"Phương thức nào dùng để chọn phần tử đầu tiên khớp với selector CSS?","options":["document.querySelector()","document.getAll()","document.pick()","window.select()"],"answer":0},
+    {"question":"localStorage dùng để làm gì trong website tĩnh?","options":["Lưu dữ liệu cục bộ trên trình duyệt","Tạo server backend","Tự động thiết kế CSS","Nén file ảnh"],"answer":0},
+    {"question":"JSON là viết tắt của cụm nào?","options":["JavaScript Object Notation","Java Source Online Network","Joined Style Object Name","JavaScript Open Navigator"],"answer":0},
+    {"question":"Hàm nào thường dùng để tạo đồng hồ đếm ngược lặp lại mỗi giây?","options":["setInterval()","setTimeoutOnce()","repeatSecond()","timerStart()"],"answer":0},
+    {"question":"Sự kiện submit thường xuất hiện ở phần tử nào?","options":["form","img","section","meta"],"answer":0},
+    {"question":"fetch() thường dùng để làm gì?","options":["Gửi hoặc lấy dữ liệu từ file/API","Thay đổi font chữ mặc định","Tạo border cho phần tử","Xóa toàn bộ HTML"],"answer":0},
+    {"question":"JSON.parse() có tác dụng gì?","options":["Chuyển chuỗi JSON thành object JavaScript","Chuyển object thành CSS","Tạo file HTML mới","Tắt sự kiện click"],"answer":0},
+    {"question":"addEventListener() dùng để làm gì?","options":["Gắn sự kiện cho phần tử","Tạo thẻ meta","Tự động đăng nhập","Tạo file JSON"],"answer":0},
+    {"question":"Cách nào kiểm tra email cơ bản bằng JavaScript?","options":["Dùng biểu thức chính quy RegExp","Dùng thẻ <img>","Dùng margin CSS","Dùng thuộc tính alt"],"answer":0},
+    {"question":"clearInterval() thường dùng khi nào?","options":["Dừng bộ đếm được tạo bởi setInterval","Xóa toàn bộ localStorage luôn luôn","Tạo thêm câu hỏi mới","Ẩn form đăng nhập"],"answer":0}
+  ]
+}

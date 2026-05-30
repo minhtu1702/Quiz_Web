@@ -1,0 +1,57 @@
+{
+  "id": "python",
+  "title": "Python Test",
+  "time": 10,
+  "questions": [
+    {
+      "question": "Python là ngôn ngữ lập trình thuộc nhóm nào?",
+      "options": ["Ngôn ngữ đánh dấu", "Ngôn ngữ lập trình bậc cao", "Ngôn ngữ định dạng giao diện", "Ngôn ngữ truy vấn duy nhất"],
+      "answer": 1
+    },
+    {
+      "question": "Hàm nào dùng để in dữ liệu ra màn hình trong Python?",
+      "options": ["echo()", "print()", "display()", "show()"],
+      "answer": 1
+    },
+    {
+      "question": "Kiểu dữ liệu nào biểu diễn danh sách trong Python?",
+      "options": ["list", "table", "arrayOnly", "group"],
+      "answer": 0
+    },
+    {
+      "question": "Ký hiệu nào thường dùng để viết chú thích một dòng trong Python?",
+      "options": ["//", "/* */", "#", "<!-- -->"],
+      "answer": 2
+    },
+    {
+      "question": "Cấu trúc nào dùng để kiểm tra điều kiện trong Python?",
+      "options": ["if", "when", "check", "caseonly"],
+      "answer": 0
+    },
+    {
+      "question": "Vòng lặp nào thường dùng để duyệt từng phần tử trong danh sách Python?",
+      "options": ["for", "select", "scan", "repeatOnly"],
+      "answer": 0
+    },
+    {
+      "question": "Từ khóa nào dùng để định nghĩa hàm trong Python?",
+      "options": ["function", "def", "method", "func"],
+      "answer": 1
+    },
+    {
+      "question": "Kết quả của biểu thức len([1, 2, 3]) là gì?",
+      "options": ["1", "2", "3", "4"],
+      "answer": 2
+    },
+    {
+      "question": "Kiểu dữ liệu bool trong Python có những giá trị nào?",
+      "options": ["yes/no", "true/false viết thường", "True/False", "0/2"],
+      "answer": 2
+    },
+    {
+      "question": "Trong Python, thụt lề dòng lệnh có ý nghĩa gì?",
+      "options": ["Chỉ để trang trí", "Xác định khối lệnh", "Tạo màu chữ", "Không ảnh hưởng gì"],
+      "answer": 1
+    }
+  ]
+}

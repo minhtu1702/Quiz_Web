@@ -1,0 +1,138 @@
+/* RESULT.CSS - Dùng cho trang kết quả */
+
+.result-card {
+    width: 92%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 32px;
+}
+
+.score-label {
+    margin: 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.score-number {
+    margin: 10px 0 24px;
+    color: var(--primary);
+    font-size: 80px;
+    line-height: 1;
+    font-weight: bold;
+}
+
+.progress {
+    height: 18px;
+    background: #e5e7eb;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background: var(--primary);
+}
+
+.result-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 28px;
+}
+
+.stat {
+    padding: 18px;
+}
+
+.stat h2 {
+    margin: 0 0 6px;
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.stat strong {
+    font-size: 30px;
+}
+
+.stat-note {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.review-section {
+    width: 92%;
+    max-width: 1000px;
+    margin: 0 auto 56px;
+}
+
+.review-title {
+    margin: 0 0 18px;
+    font-size: 30px;
+}
+
+.review-list {
+    display: grid;
+    gap: 16px;
+}
+
+.review-item {
+    padding: 20px;
+}
+
+.review-item.correct {
+    border-left: 6px solid var(--success);
+}
+
+.review-item.wrong {
+    border-left: 6px solid var(--danger);
+}
+
+.review-question {
+    margin: 0 0 10px;
+    font-weight: bold;
+}
+
+.answer-line {
+    margin: 6px 0;
+    color: var(--muted);
+    word-break: break-word;
+}
+
+.answer-line strong {
+    color: var(--text);
+}
+
+.correct-text {
+    color: #15803d;
+    font-weight: bold;
+}
+
+.wrong-text {
+    color: #b91c1c;
+    font-weight: bold;
+}
+
+.mt-4 {
+    margin-top: 24px;
+}
+
+@media (max-width: 992px) {
+    .result-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .result-card {
+        padding: 22px;
+    }
+
+    .score-number {
+        font-size: 58px;
+    }
+
+    .result-stats {
+        grid-template-columns: 1fr;
+    }
+}

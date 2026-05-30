@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Trang kết quả bài thi trắc nghiệm trực tuyến, hiển thị điểm số và đáp án đúng cho từng câu.">
+    <meta name="keywords" content="kết quả bài thi, đáp án đúng, chấm điểm tự động, quiz result">
+    <title>Kết quả bài thi | Hệ thống thi trắc nghiệm trực tuyến</title>
+    <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/result.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="exams.html">
+                <img src="../img/quiz_online_logo.png" alt="Logo hệ thống thi trắc nghiệm trực tuyến">
+            </a>
+            <nav class="main-menu">
+                <a href="exams.html">Trang chủ</a>
+                <a href="exams.html#examList">Danh sách bài thi</a>
+            </nav>
+            <div class="nav-actions">
+                <span>Xin chào, <strong data-current-user>Người dùng</strong></span>
+                <button class="btn btn-secondary" type="button" data-logout>Đăng xuất</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="result-card card-glass">
+            <p class="score-label" id="resultTitle">Kết quả bài thi</p>
+            <p id="submitMode" class="hero-text"></p>
+            <div id="scorePercent" class="score-number">0%</div>
+            <div class="progress">
+                <div id="progressBar" class="progress-bar"></div>
+            </div>
+            <div class="result-stats">
+
+                <article class="stat">
+                    <h2>Điểm số</h2>
+                    <strong id="scorePoint">0 / 10</strong>
+                </article>
+                <article class="stat">
+                    <h2>Số câu đúng</h2>
+                    <strong id="correctCount">0</strong>
+                </article>
+                <article class="stat">
+                    <h2>Số câu sai/chưa làm</h2>
+                    <strong id="wrongCount">0</strong>
+                </article>
+                <article class="stat">
+                    <h2>Tổng số câu</h2>
+                    <strong id="totalCount">0</strong>
+                </article>
+                <article class="stat">
+                    <h2>Thời gian làm bài</h2>
+                    <strong id="timeUsed">00:00</strong>
+                    <p id="timeLimit" class="stat-note">Thời lượng: 0 phút</p>
+                </article>
+            </div>
+            <button id="backHomeBtn" class="btn btn-primary mt-4" type="button">Về trang chủ</button>
+        </section>
+
+        <section class="review-section">
+            <h2 id="reviewTitle" class="review-title">Đáp án chi tiết</h2>
+            <div id="reviewList" class="review-list"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-about">
+                <h2>Hệ thống thi trắc nghiệm trực tuyến</h2>
+                <p>Website hỗ trợ chọn bài thi, làm bài trắc nghiệm, tự động chấm điểm và xem kết quả ngay trên trình
+                    duyệt.</p>
+            </div>
+            <div class="footer-info">
+                <h3>Công nghệ sử dụng</h3>
+                <p>HTML • CSS • JavaScript</p>
+                <p>JSON • Fetch API • localStorage</p>
+            </div>
+            <div class="footer-contact">
+                <h3>Thông tin đề tài</h3>
+                <p>Học phần: Thiết kế và lập trình Web cơ bản</p>
+                <p>© 2026 - Đàm Minh Tú</p>
+            </div>
+        </div>
+    </footer>
+    <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/common.js"></script>
+    <script src="../js/result.js"></script>
+</body>
+
+</html>

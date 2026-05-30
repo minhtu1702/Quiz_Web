@@ -1,0 +1,503 @@
+/* =====================================================
+   STYLE.CSS - PHẦN GIAO DIỆN CHUNG CHO TOÀN BỘ WEBSITE
+   Mục đích: đồng bộ nền, kiểu chữ, màu sắc, header, footer,
+   nút bấm, card, form và responsive cơ bản.
+   Các thuộc tính dùng đều dễ giải thích: margin, padding,
+   display flex/grid, color, background, border, border-radius.
+   ===================================================== */
+
+/* 1. Biến dùng chung: đổi màu/font ở đây thì toàn bộ website đổi theo */
+:root {
+    --main-bg: #f3f6fb;
+    --white: #ffffff;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --success: #16a34a;
+    --danger: #dc2626;
+    --border: #d8dee9;
+    --light-blue: #eaf2ff;
+    --light-green: #eafaf0;
+    --light-red: #fff1f2;
+    --shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    --radius: 16px;
+    --font-main: Arial, Helvetica, sans-serif;
+}
+
+/* 2. Reset cơ bản */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-main);
+    color: var(--text);
+    background: var(--main-bg);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: var(--primary);
+}
+
+/* 3. Khung nội dung dùng chung */
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 5. Header dùng chung */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    width: 100%;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+/* Trên tablet và mobile, header không cố định ở phía trên để màn hình có nhiều không gian hơn. */
+@media (max-width: 992px) {
+    .site-header {
+        position: static;
+    }
+}
+
+.header-inner {
+    min-height: 92px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    color: var(--text);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Logo dùng chung cho tất cả header. Bấm vào logo để về trang chủ. */
+.brand img {
+    width: 74px;
+    height: 74px;
+    object-fit: contain;
+}
+
+
+/* Khu vực tài khoản nằm bên phải header */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    color: var(--muted);
+}
+
+.nav-actions strong {
+    color: var(--text);
+}
+
+.text-link {
+    color: var(--primary);
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* 6. Footer dùng chung */
+.site-footer {
+    margin-top: 40px;
+    background: #1e293b;
+    color: #e5e7eb;
+}
+
+.footer-inner {
+    width: 92%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 28px 0;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 24px;
+}
+
+.site-footer h2,
+.site-footer h3 {
+    margin: 0 0 10px;
+    color: var(--white);
+}
+
+.site-footer h2 {
+    font-size: 20px;
+}
+
+.site-footer h3 {
+    font-size: 16px;
+}
+
+.site-footer p {
+    margin: 6px 0;
+    color: #cbd5e1;
+}
+
+/* 7. Nút bấm dùng chung */
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.btn-primary {
+    color: var(--white);
+    background: var(--primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: var(--primary-dark);
+}
+
+.btn-secondary {
+    color: var(--text);
+    background: #eef2f7;
+    border-color: var(--border);
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus {
+    background: #e2e8f0;
+}
+
+.btn-danger {
+    color: var(--white);
+    background: var(--danger);
+}
+
+.btn-danger:hover,
+.btn-danger:focus {
+    background: #b91c1c;
+}
+
+.btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+/* 8. Card dùng chung */
+.card,
+.auth-card,
+.exam-card,
+.question-card,
+.navigator,
+.result-card,
+.review-item,
+.stat {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.card-glass {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+/* 9. Form dùng chung */
+.form-group {
+    margin-bottom: 10px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-control {
+    width: 100%;
+    padding: 9px 12px;
+    color: var(--text);
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    outline: none;
+}
+
+.form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.input-error {
+    border-color: #dc2626;
+}
+
+.field-error {
+    display: block;
+    min-height: 14px;
+    margin-top: 3px;
+    color: var(--danger);
+    font-size: 13px;
+    line-height: 1.2;
+}
+
+.message {
+    margin-top: 14px;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.message.error {
+    color: #991b1b;
+    background: var(--light-red);
+    border: 1px solid #fecaca;
+}
+
+.message.success {
+    color: #166534;
+    background: var(--light-green);
+    border: 1px solid #bbf7d0;
+}
+
+/* 10. Thành phần phụ dùng chung */
+
+.hero-text {
+    max-width: 760px;
+    margin: 0 0 28px;
+    color: var(--muted);
+    font-size: 17px;
+}
+
+/* 12. Responsive chung */
+
+
+@media (max-width: 900px) {
+    .header-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .nav-actions {
+        width: 100%;
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 14px 0;
+    }
+
+    .container {
+        width: 94%;
+    }
+}
+
+@media (max-width: 480px) {
+    .brand span {
+        font-size: 15px;
+    }
+}
+
+/* Logo nhỏ hơn trên điện thoại để không chiếm nhiều chiều cao header */
+@media (max-width: 480px) {
+    .brand img {
+        width: 58px;
+        height: 58px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .footer-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+/* Navigation đơn giản trong header */
+.main-menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.main-menu a {
+    padding: 9px 14px;
+    color: var(--text);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+.main-menu a:hover,
+.main-menu a:focus {
+    color: var(--primary);
+    background: var(--light-blue);
+}
+
+@media (max-width: 900px) {
+    .main-menu {
+        width: 100%;
+        justify-content: flex-start;
+    }
+}
+
+/* =====================================================
+   CẬP NHẬT HEADER RESPONSIVE
+   Desktop: logo - menu - tài khoản nằm trên một hàng.
+   Tablet: logo và tài khoản ở hàng trên, menu xuống hàng dưới.
+   Mobile: logo căn giữa, menu dạng 2 nút ngang, tài khoản gọn bên dưới.
+   ===================================================== */
+.header-inner {
+    min-height: 86px;
+    flex-wrap: wrap;
+}
+
+.main-menu {
+    flex: 1;
+    justify-content: center;
+}
+
+.nav-actions {
+    justify-content: flex-end;
+}
+
+@media (max-width: 992px) {
+    .header-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 0;
+        gap: 12px;
+    }
+
+    .brand {
+        order: 1;
+    }
+
+    .nav-actions {
+        order: 2;
+        width: auto;
+        justify-content: flex-end;
+        gap: 10px;
+    }
+
+    .main-menu {
+        order: 3;
+        width: 100%;
+        flex: none;
+        justify-content: center;
+        padding-top: 8px;
+        border-top: 1px solid var(--border);
+    }
+}
+
+@media (max-width: 576px) {
+    .header-inner {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 12px 0 14px;
+    }
+
+    .brand img {
+        width: 68px;
+        height: 68px;
+    }
+
+    .main-menu {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        padding-top: 10px;
+    }
+
+    .main-menu a {
+        padding: 10px 8px;
+        background: #eef2f7;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        font-size: 14px;
+    }
+
+    .nav-actions {
+        width: 100%;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .nav-actions span {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .nav-actions .btn {
+        width: 100%;
+        padding: 10px 12px;
+    }
+}
+
+/* Form đăng nhập/đăng ký gọn hơn để các ô nhập liệu không cách xa nhau */
+.auth-card .form-group {
+    margin-bottom: 8px;
+}
+
+.auth-card .form-control {
+    min-height: 42px;
+}
+
+.auth-card .btn {
+    margin-top: 6px;
+}
+
+/* Header desktop: đặt navigation gần logo, tài khoản nằm bên phải */
+@media (min-width: 993px) {
+    .header-inner {
+        justify-content: flex-start;
+    }
+
+    .main-menu {
+        flex: none;
+        justify-content: flex-start;
+        margin-left: 24px;
+    }
+
+    .nav-actions {
+        margin-left: auto;
+    }
+}

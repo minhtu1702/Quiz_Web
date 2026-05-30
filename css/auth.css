@@ -1,0 +1,72 @@
+/* AUTH.CSS - Dùng cho trang đăng nhập và đăng ký */
+
+.auth-layout {
+    width: 92%;
+    max-width: 1200px;
+    min-height: calc(100vh - 110px);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 0;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 430px;
+    padding: 20px 24px;
+}
+
+.auth-icon {
+    width: 42px;
+    height: 42px;
+    margin: 0 auto 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--light-blue);
+    border-radius: 12px;
+    font-size: 20px;
+}
+
+.auth-title {
+    margin: 0 0 4px;
+    font-size: 28px;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.auth-subtitle {
+    margin: 0 0 14px;
+    color: var(--muted);
+    line-height: 1.45;
+    text-align: center;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.mt-4 {
+    margin-top: 12px;
+}
+
+@media (max-width: 768px) {
+    .auth-layout {
+        width: 94%;
+        min-height: auto;
+        padding: 16px 0;
+    }
+
+    .auth-card {
+        padding: 18px;
+    }
+
+    .auth-title {
+        font-size: 26px;
+    }
+
+    .auth-subtitle {
+        margin-bottom: 12px;
+    }
+}

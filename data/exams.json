@@ -1,0 +1,47 @@
+[
+  {
+    "id": "html",
+    "title": "HTML Test",
+    "description": "Kiểm tra kiến thức về cấu trúc tài liệu, thẻ semantic, form và SEO cơ bản.",
+    "file": "../data/html.json",
+    "time": 8,
+    "questions": 10,
+    "icon": "📄"
+  },
+  {
+    "id": "css",
+    "title": "CSS Test",
+    "description": "Kiểm tra kiến thức về selector, Flexbox, Grid, responsive và hiệu ứng giao diện.",
+    "file": "../data/css.json",
+    "time": 8,
+    "questions": 10,
+    "icon": "🎨"
+  },
+  {
+    "id": "javascript",
+    "title": "JavaScript Test",
+    "description": "Kiểm tra kiến thức DOM, sự kiện, localStorage, validation và xử lý dữ liệu JSON.",
+    "file": "../data/javascript.json",
+    "time": 10,
+    "questions": 10,
+    "icon": "⚙️"
+  },
+  {
+    "id": "php",
+    "title": "PHP Test",
+    "description": "Kiểm tra kiến thức PHP cơ bản: biến, mảng, form, phương thức GET/POST và xử lý dữ liệu phía server.",
+    "file": "../data/php.json",
+    "time": 10,
+    "questions": 10,
+    "icon": "🐘"
+  },
+  {
+    "id": "python",
+    "title": "Python Test",
+    "description": "Kiểm tra kiến thức Python cơ bản: biến, kiểu dữ liệu, điều kiện, vòng lặp, hàm và danh sách.",
+    "file": "../data/python.json",
+    "time": 10,
+    "questions": 10,
+    "icon": "🐍"
+  }
+]

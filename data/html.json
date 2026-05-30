@@ -1,0 +1,15 @@
+{
+  "id":"html","title":"HTML Test","time":8,
+  "questions":[
+    {"question":"Thẻ HTML nào thường dùng để chứa nội dung chính duy nhất của một trang web?","options":["<main>","<div>","<span>","<footer>"],"answer":0},
+    {"question":"Thuộc tính nào giúp liên kết nhãn văn bản với một ô input để tăng khả năng truy cập?","options":["class","for","src","href"],"answer":1},
+    {"question":"Thẻ nào phù hợp nhất để tạo thanh điều hướng chính của website?","options":["<section>","<nav>","<article>","<aside>"],"answer":1},
+    {"question":"Meta tag nào giúp giao diện responsive hiển thị đúng trên thiết bị di động?","options":["<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">","<meta charset=\"UTF-8\">","<title>Online Quiz</title>","<meta name=\"keywords\" content=\"quiz\">"],"answer":0},
+    {"question":"Thẻ nào dùng để nhúng hình ảnh vào trang web?","options":["<image>","<img>","<picture-only>","<src>"],"answer":1},
+    {"question":"Thuộc tính alt của ảnh có vai trò gì?","options":["Tạo hiệu ứng động","Mô tả ảnh cho SEO và trình đọc màn hình","Đổi màu ảnh","Tăng dung lượng ảnh"],"answer":1},
+    {"question":"Thẻ nào thường dùng để tạo một biểu mẫu nhập liệu?","options":["<form>","<table>","<canvas>","<header>"],"answer":0},
+    {"question":"Trong HTML5, <article> thường dùng cho loại nội dung nào?","options":["Nội dung độc lập có thể tái sử dụng như bài viết hoặc tin tức","Chỉ dùng để chứa logo","Chỉ dùng để tạo nút bấm","Chỉ dùng để tạo ảnh nền"],"answer":0},
+    {"question":"Thuộc tính required trong input dùng để làm gì?","options":["Bắt buộc người dùng nhập dữ liệu trước khi gửi form","Ẩn input khỏi màn hình","Tự động xóa dữ liệu","Chuyển input thành nút bấm"],"answer":0},
+    {"question":"Thẻ heading nào có mức quan trọng cao nhất trên trang?","options":["<h6>","<h3>","<h1>","<p>"],"answer":2}
+  ]
+}

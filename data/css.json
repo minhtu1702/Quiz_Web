@@ -1,0 +1,15 @@
+{
+  "id":"css","title":"CSS Test","time":8,
+  "questions":[
+    {"question":"Selector nào dùng để chọn phần tử có id là header?","options":[".header","#header","header()","*header"],"answer":1},
+    {"question":"Thuộc tính nào dùng để tạo bố cục Flexbox?","options":["display: flex;","position: flex;","layout: flex;","float: flex;"],"answer":0},
+    {"question":"grid-template-columns: repeat(3, 1fr) có nghĩa là gì?","options":["Tạo 3 cột có chiều rộng bằng nhau","Tạo 3 dòng có chiều cao bằng nhau","Tạo 1 cột rộng gấp 3","Ẩn 3 phần tử đầu tiên"],"answer":0},
+    {"question":"Media Queries thường dùng để làm gì?","options":["Kết nối cơ sở dữ liệu","Tạo giao diện thích ứng theo kích thước màn hình","Mã hóa mật khẩu","Gửi email tự động"],"answer":1},
+    {"question":"Thuộc tính nào giúp tạo hiệu ứng chuyển động mượt khi hover?","options":["transition","transform-only","animation-name-only","display"],"answer":0},
+    {"question":"box-sizing: border-box giúp điều gì?","options":["Tính padding và border vào tổng kích thước phần tử","Ẩn border khỏi giao diện","Chỉ áp dụng màu nền","Xóa margin mặc định"],"answer":0},
+    {"question":"Pseudo-class nào áp dụng khi người dùng đưa chuột lên phần tử?","options":[":active",":hover",":focus",":visited"],"answer":1},
+    {"question":"Thuộc tính nào thường dùng để bo góc phần tử?","options":["border-radius","corner-size","round-box","box-round"],"answer":0},
+    {"question":"Trong CSS, z-index có tác dụng gì?","options":["Điều chỉnh thứ tự chồng lớp của phần tử","Tăng tốc độ tải ảnh","Thay đổi font chữ","Căn giữa văn bản"],"answer":0},
+    {"question":"Đơn vị rem phụ thuộc vào yếu tố nào?","options":["Kích thước font của phần tử gốc html","Chiều rộng ảnh","Màu nền body","Tốc độ mạng"],"answer":0}
+  ]
+}

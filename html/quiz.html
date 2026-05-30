@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Trang làm bài thi trắc nghiệm trực tuyến có đồng hồ đếm ngược, điều hướng câu hỏi và tự động nộp bài.">
+    <meta name="keywords" content="Làm bài thi, đồng hồ đếm ngược, tự động chấm điểm, JavaScript quiz">
+    <title>Làm bài thi | Hệ thống thi trắc nghiệm trực tuyến</title>
+    <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/quiz.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="exams.html">
+                <img src="../img/quiz_online_logo.png" alt="Logo hệ thống thi trắc nghiệm trực tuyến">
+            </a>
+            <nav class="main-menu">
+                <a href="exams.html">Trang chủ</a>
+                <a href="exams.html#examList">Danh sách bài thi</a>
+            </nav>
+            <div class="nav-actions">
+                <span>Xin chào, <strong data-current-user>Người dùng</strong></span>
+                <button class="btn btn-secondary" type="button" data-logout>Đăng xuất</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="quizMain" class="quiz-layout">
+        <section class="quiz-top card-glass">
+            <div>
+                <p class="badge-soft">Online Quiz Taking</p>
+                <h1 id="examTitle">Đang tải đề thi...</h1>
+            </div>
+            <div class="timer" id="timer">00:00</div>
+        </section>
+
+        <div class="quiz-content">
+            <section class="question-card card-glass">
+                <h2 id="questionTitle">Câu hỏi</h2>
+                <p id="questionText" class="question-text">Đang tải nội dung câu hỏi...</p>
+                <fieldset>
+                    <ul id="optionsList" class="options-list"></ul>
+                </fieldset>
+                <div class="quiz-controls">
+                    <button id="prevBtn" class="btn btn-secondary" type="button">Câu trước</button>
+                    <button id="nextBtn" class="btn btn-secondary" type="button">Câu tiếp theo</button>
+                    <button id="submitBtn" class="btn btn-danger" type="button">Nộp bài</button>
+                </div>
+            </section>
+
+            <aside class="navigator card-glass">
+                <h2 id="navigatorTitle">Danh sách câu hỏi</h2>
+                <p class="hero-text">Câu đã làm sẽ chuyển sang màu xanh.</p>
+                <div id="questionMap" class="question-map"></div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-about">
+                <h2>Hệ thống thi trắc nghiệm trực tuyến</h2>
+                <p>Website hỗ trợ chọn bài thi, làm bài trắc nghiệm, tự động chấm điểm và xem kết quả ngay trên trình
+                    duyệt.</p>
+            </div>
+            <div class="footer-info">
+                <h3>Công nghệ sử dụng</h3>
+                <p>HTML • CSS • JavaScript</p>
+                <p>JSON • Fetch API • localStorage</p>
+            </div>
+            <div class="footer-contact">
+                <h3>Thông tin đề tài</h3>
+                <p>Học phần: Thiết kế và lập trình Web cơ bản</p>
+                <p>© 2026 - Đàm Minh Tú</p>
+            </div>
+        </div>
+    </footer>
+    <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/common.js"></script>
+    <script src="../js/quiz.js"></script>
+</body>
+
+</html>

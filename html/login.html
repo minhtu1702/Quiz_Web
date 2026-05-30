@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Đăng nhập hệ thống thi trắc nghiệm trực tuyến để chọn bài thi và làm bài trên trình duyệt.">
+    <meta name="keywords" content="thi trắc nghiệm, quiz online, đăng nhập, HTML CSS JavaScript">
+    <title>Đăng nhập | Hệ thống thi trắc nghiệm trực tuyến</title>
+    <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/auth.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="login.html">
+                <img src="../img/quiz_online_logo.png" alt="Logo hệ thống thi trắc nghiệm trực tuyến">
+            </a>
+            <nav class="main-menu">
+                <a href="login.html">Đăng nhập</a>
+                <a href="register.html">Đăng ký</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="auth-layout">
+        <section class="auth-card card-glass">
+                    <div class="auth-icon">✍️</div>
+                    <h1 id="loginTitle" class="auth-title">Đăng nhập</h1>
+                    <p class="auth-subtitle">Vào hệ thống để chọn bài thi và bắt đầu làm bài.</p>
+
+                    <form id="loginForm" novalidate>
+                        <div class="form-group">
+                            <label class="form-label" for="account">Username hoặc email</label>
+                            <input class="form-control" id="account" name="account" type="text" autocomplete="username" placeholder="Ví dụ: admin" required>
+                            <small id="accountError" class="field-error" data-error-for="account"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="password">Mật khẩu</label>
+                            <input class="form-control" id="password" name="password" type="password" autocomplete="current-password" placeholder="Tối thiểu 6 ký tự" required>
+                            <small id="passwordError" class="field-error" data-error-for="password"></small>
+                        </div>
+
+                        <button class="btn btn-primary w-100" type="submit">Đăng nhập</button>
+                        <div id="formMessage" class="message" hidden></div>
+                    </form>
+
+                    <p class="text-center mt-4">Chưa có tài khoản? <a class="text-link" href="register.html">Đăng ký ngay</a></p>
+                    <p class="text-center"><small>Tài khoản mẫu: <strong>admin</strong> / <strong>123456</strong></small></p>
+                </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-about">
+                <h2>Hệ thống thi trắc nghiệm trực tuyến</h2>
+                <p>Website hỗ trợ chọn bài thi, làm bài trắc nghiệm, tự động chấm điểm và xem kết quả ngay trên trình duyệt.</p>
+            </div>
+            <div class="footer-info">
+                <h3>Công nghệ sử dụng</h3>
+                <p>HTML • CSS • JavaScript</p>
+                <p>JSON • Fetch API • localStorage</p>
+            </div>
+            <div class="footer-contact">
+                <h3>Thông tin đề tài</h3>
+                <p>Học phần: Thiết kế và lập trình Web cơ bản</p>
+                <p>© 2026 - Đàm Minh Tú</p>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/common.js"></script>
+    <script src="../js/login.js"></script>
+</body>
+</html>

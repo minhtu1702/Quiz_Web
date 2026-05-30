@@ -1,0 +1,57 @@
+{
+  "id": "php",
+  "title": "PHP Test",
+  "time": 10,
+  "questions": [
+    {
+      "question": "PHP thường được sử dụng chủ yếu để làm gì trong lập trình web?",
+      "options": ["Thiết kế giao diện bằng CSS", "Xử lý logic phía máy chủ", "Tạo ảnh vector", "Quản lý font chữ"],
+      "answer": 1
+    },
+    {
+      "question": "Biến trong PHP bắt đầu bằng ký tự nào?",
+      "options": ["#", "$", "@", "%"],
+      "answer": 1
+    },
+    {
+      "question": "Câu lệnh nào dùng để in dữ liệu ra màn hình trong PHP?",
+      "options": ["echo", "printScreen", "display", "show"],
+      "answer": 0
+    },
+    {
+      "question": "Cặp thẻ nào dùng để viết mã PHP trong file .php?",
+      "options": ["<script></script>", "<?php ?>", "<php></php>", "{{ }}"],
+      "answer": 1
+    },
+    {
+      "question": "Mảng trong PHP có thể lưu trữ điều gì?",
+      "options": ["Chỉ số nguyên", "Chỉ chuỗi ký tự", "Nhiều giá trị trong một biến", "Chỉ file hình ảnh"],
+      "answer": 2
+    },
+    {
+      "question": "Biến siêu toàn cục nào nhận dữ liệu gửi từ form bằng phương thức POST?",
+      "options": ["$_GET", "$_POST", "$_FORM", "$_DATA"],
+      "answer": 1
+    },
+    {
+      "question": "Hàm nào thường dùng để đếm số phần tử trong một mảng PHP?",
+      "options": ["length()", "sizeOfText()", "count()", "total()"],
+      "answer": 2
+    },
+    {
+      "question": "Toán tử nào dùng để nối chuỗi trong PHP?",
+      "options": ["+", ".", "&", "|"],
+      "answer": 1
+    },
+    {
+      "question": "Câu lệnh if trong PHP dùng để làm gì?",
+      "options": ["Lặp lại một đoạn mã", "Kiểm tra điều kiện và rẽ nhánh xử lý", "Khai báo file CSS", "Tạo bảng dữ liệu"],
+      "answer": 1
+    },
+    {
+      "question": "File PHP thường có phần mở rộng nào?",
+      "options": [".html", ".css", ".php", ".json"],
+      "answer": 2
+    }
+  ]
+}

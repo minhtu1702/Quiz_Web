@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Đăng ký tài khoản làm bài thi trắc nghiệm trực tuyến bằng website tĩnh.">
+    <meta name="keywords" content="đăng ký, thi trực tuyến, quiz, validation form">
+    <title>Đăng ký | Hệ thống thi trắc nghiệm trực tuyến</title>
+    <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/auth.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="login.html">
+                <img src="../img/quiz_online_logo.png" alt="Logo hệ thống thi trắc nghiệm trực tuyến">
+            </a>
+            <nav class="main-menu">
+                <a href="login.html">Đăng nhập</a>
+                <a href="register.html">Đăng ký</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="auth-layout">
+        <section class="auth-card card-glass">
+            <div class="auth-icon">📝</div>
+            <h1 id="registerTitle" class="auth-title">Đăng ký</h1>
+            <p class="auth-subtitle">Tạo tài khoản mới</p>
+
+            <form id="registerForm" novalidate>
+                <div class="form-group">
+                    <label class="form-label" for="fullName">Họ và tên</label>
+                    <input class="form-control" id="fullName" name="fullName" type="text" autocomplete="name" required>
+                    <small id="fullNameError" class="field-error" data-error-for="fullName"></small>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="username">Tên đăng nhập</label>
+                    <input class="form-control" id="username" name="username" type="text" autocomplete="username"
+                        required>
+                    <small id="usernameError" class="field-error" data-error-for="username"></small>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="email">Email</label>
+                    <input class="form-control" id="email" name="email" type="email" autocomplete="email" required>
+                    <small id="emailError" class="field-error" data-error-for="email"></small>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="password">Mật khẩu</label>
+                    <input class="form-control" id="password" name="password" type="password"
+                        autocomplete="new-password" required>
+                    <small id="passwordError" class="field-error" data-error-for="password"></small>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="confirmPassword">Nhập lại mật khẩu</label>
+                    <input class="form-control" id="confirmPassword" name="confirmPassword" type="password"
+                        autocomplete="new-password" required>
+                    <small id="confirmPasswordError" class="field-error" data-error-for="confirmPassword"></small>
+                </div>
+
+                <button class="btn btn-primary w-100" type="submit">Tạo tài khoản</button>
+                <div id="formMessage" class="message" hidden></div>
+            </form>
+
+            <p class="text-center mt-4">Đã có tài khoản? <a class="text-link" href="login.html">Đăng nhập</a></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-about">
+                <h2>Hệ thống thi trắc nghiệm trực tuyến</h2>
+                <p>Website hỗ trợ chọn bài thi, làm bài trắc nghiệm, tự động chấm điểm và xem kết quả ngay trên trình
+                    duyệt.</p>
+            </div>
+            <div class="footer-info">
+                <h3>Công nghệ sử dụng</h3>
+                <p>HTML • CSS • JavaScript</p>
+                <p>JSON • Fetch API • localStorage</p>
+            </div>
+            <div class="footer-contact">
+                <h3>Thông tin đề tài</h3>
+                <p>Học phần: Thiết kế và lập trình Web cơ bản</p>
+                <p>© 2026 - Đàm Minh Tú</p>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/common.js"></script>
+    <script src="../js/register.js"></script>
+</body>
+
+</html>
